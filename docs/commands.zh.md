@@ -20,7 +20,7 @@
 
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
-| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。 | `Claude Code` `通用` | `/plugin marketplace add buddy/buddy-plugin` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。 | `Claude Code` `通用` | `/plugin marketplace add buddy/buddy-plugin` | — | ⭐ 20<br><sub>2026-11-25</sub> |
 
 ## 编排与多代理协作
 
@@ -32,11 +32,11 @@
 
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
-| **[AutoSR](https://github.com/AutoResearch-Factory/AutoSR)** | 多 agent 符号回归（symbolic regression）Claude Code 插件，精确恢复所有已发表的符号回归系统都解不出的 3 道 cp3-bench 题。 | `Claude Code` | `symbolic-regression` `equation-discovery` `mcts` | — | — |
+| **[AutoSR](https://github.com/AutoResearch-Factory/AutoSR)** | 多 agent 符号回归（symbolic regression）Claude Code 插件，精确恢复所有已发表的符号回归系统都解不出的 3 道 cp3-bench 题。 | `Claude Code` | `symbolic-regression` `equation-discovery` `mcts` | — | ⭐ 5<br><sub>2026-12-01</sub> |
 
 ## 安全与合规
 
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
-| **[Gemini CLI Security Extension](https://github.com/gemini-cli-extensions/security)** `官方` | Google 官方 Gemini CLI 安全扩展，提供 /security:analyze 与 /security:scan-deps 命令，用于审查代码变更与依赖漏洞。 | `Gemini CLI` | `gemini extensions install https://github.com/gemini-cli-extensions/security` | — | ⭐ 798<br><sub>2026-07-25</sub> |
+| **[Gemini CLI Security Extension](https://github.com/gemini-cli-extensions/security)** `官方` | Google 官方 Gemini CLI 安全扩展，提供 /security:analyze 与 /security:scan-deps 命令，用于审查代码变更与依赖漏洞。 | `Gemini CLI` | `gemini extensions install https://github.com/gemini-cli-extensions/security` | — | ⭐ 800<br><sub>2026-07-25</sub> |
 

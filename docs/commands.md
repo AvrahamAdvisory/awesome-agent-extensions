@@ -20,7 +20,7 @@
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
-| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `Official` | Official Buddy.Works plugin and skill that lets coding agents deploy apps to sandboxes, publish static sites, expose localhost through tunnels, attach domains, run pipelines and review pull requests through the bdy CLI. | `Claude Code` `Universal` | `/plugin marketplace add buddy/buddy-plugin` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `Official` | Official Buddy.Works plugin and skill that lets coding agents deploy apps to sandboxes, publish static sites, expose localhost through tunnels, attach domains, run pipelines and review pull requests through the bdy CLI. | `Claude Code` `Universal` | `/plugin marketplace add buddy/buddy-plugin` | — | ⭐ 20<br><sub>2026-11-25</sub> |
 
 ## Agent Orchestration & Workflows
 
@@ -32,11 +32,11 @@
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
-| **[AutoSR](https://github.com/AutoResearch-Factory/AutoSR)** | Claude Code plugin for symbolic regression that searches over Research States. It exactly recovers 3 cp3-bench problems that 12 published SR systems fail to solve. | `Claude Code` | `symbolic-regression` `equation-discovery` `mcts` | — | — |
+| **[AutoSR](https://github.com/AutoResearch-Factory/AutoSR)** | Claude Code plugin for symbolic regression that searches over Research States. It exactly recovers 3 cp3-bench problems that 12 published SR systems fail to solve. | `Claude Code` | `symbolic-regression` `equation-discovery` `mcts` | — | ⭐ 5<br><sub>2026-12-01</sub> |
 
 ## Security & Compliance
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
-| **[Gemini CLI Security Extension](https://github.com/gemini-cli-extensions/security)** `Official` | Official Google Gemini CLI extension adding /security:analyze and /security:scan-deps commands to review code changes and known dependency vulnerabilities. | `Gemini CLI` | `gemini extensions install https://github.com/gemini-cli-extensions/security` | — | ⭐ 798<br><sub>2026-07-25</sub> |
+| **[Gemini CLI Security Extension](https://github.com/gemini-cli-extensions/security)** `Official` | Official Google Gemini CLI extension adding /security:analyze and /security:scan-deps commands to review code changes and known dependency vulnerabilities. | `Gemini CLI` | `gemini extensions install https://github.com/gemini-cli-extensions/security` | — | ⭐ 800<br><sub>2026-07-25</sub> |
 
